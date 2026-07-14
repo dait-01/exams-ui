@@ -1,1 +1,1 @@
-# exams-ui
+# Examzzz
